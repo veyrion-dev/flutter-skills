@@ -1,0 +1,5 @@
+name: "flutter_soft_ui_design"
+title: "Flutter Soft UI design"
+description: "Design modern clear Soft UI (Neumorphism) in Flutter: dual-shadow extruded/inset surfaces, base-color tokens and shade derivation, light/dark palettes, depth/radius/spacing scales, component recipes (surface, button, inset field, switch, slider, chip, bottom bar), ThemeExtension + Material 3 theming, Arabic/English RTL, accessibility and blur performance guardrails, package verdicts, and design QA. مهارة تصميم Soft UI نيومورفيزم فلاتر — تصميم واجهات ناعمة بظلال مزدوجة، ألوان وحالات ومكونات، عربي وإنجليزي، وضع ليلي."
+category: "Work and knowledge"
+include_in_prompt: true

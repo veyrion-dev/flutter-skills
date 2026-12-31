@@ -1,0 +1,5 @@
+name: "flutter_programming"
+title: "Flutter programming"
+description: "Program in Flutter and Dart end to end: Dart language and null safety, declarative UI, layout, Material 3/Cupertino theming, navigation, state management and MVVM architecture, networking, persistence, Arabic/English RTL internationalization, accessibility, animations, testing, DevTools performance, platform channels and plugins, build and release for Android/iOS/web/desktop, CI/CD, security, and building an app from scratch. مهارة البرمجة بفلاتر دارت — برمجة تطبيقات فلاتر من الصفر حتى النشر، واجهات عربي وإنجليزي، إدارة حالة، اختبار، وبناء وإصدار."
+category: "Work and knowledge"
+include_in_prompt: true
